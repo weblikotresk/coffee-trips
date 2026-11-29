@@ -1,0 +1,13 @@
+{
+  "title": "Бленд\nVORTEX №3\nВкусвилл Кафе",
+  "process": "натуральная(?) обработка",
+  "method": "эспрессо",
+  "date": "28/09/2026",
+  "acidity": 3,
+  "bitterness": 4,
+  "body": 5,
+  "location": "Вкусвилл Кафе, Москва, ЮАО",
+  "flavors": { "berries": 2, "spices": 1, "nuts": 3 },
+  "total": 8.5,
+  "photoFile": "vortex.jpg"
+}

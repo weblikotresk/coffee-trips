@@ -1,0 +1,23 @@
+# СЃРµРєСЂРµС‚С‹ Рё РѕРєСЂСѓР¶РµРЅРёРµ
+render-secret.txt
+*.env
+.env*
+renderer/.env.local
+
+# Р·Р°РІРёСЃРёРјРѕСЃС‚Рё Рё СЃР±РѕСЂРєР°
+node_modules/
+renderer/node_modules/
+renderer/out/
+dist/
+
+# vercel
+.vercel/
+
+# РћРЎ
+Thumbs.db
+.DS_Store
+docs/ideas.md
+
+# исходные Figma-экспорты (локально)
+Frame *.png
+Frame *.svg
